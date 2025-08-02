@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "filepond": "^4.32.7",
+    "react-filepond": "^7.1.3"
+  }
+}
